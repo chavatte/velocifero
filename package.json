@@ -1,0 +1,23 @@
+{
+  "name": "velocifero",
+  "version": "0.0.666",
+  "description": "VELOCÍFERO // PROTOCOLO MEFYSTO — Simulação estratégica e incremental de expansão neural autônoma",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "João Carlos Chavatte",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chavatte/velocifero.git"
+  },
+  "homepage": "https://velocifero.chavatte.dpdns.org/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "typecheck": "vite build --mode production"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
